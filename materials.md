@@ -21,14 +21,14 @@ Slides will sometimes be posted.  -->
 | T September 22 | [Introduction and linear algebra review](lectures/2025fall/intro.pdf) | [Introduction](notes/2025fall/lec1.pdf) |  | |
 | Th September 24 | [Geometry in linear optimization](lectures/2025fall/lp.pdf) | [Geometry](notes/2025fall/lec2.pdf) |  | |
 | T September 29 | [Modeling linear programs and the simplex method](lectures/2025fall/lp.pdf) | [Solving](notes/2025fall/lec3.pdf) | [Linear programming]({{ '/quiz/quiz1-practice.html' | relative_url }}) | |
-| Th October 1 | [Linear programming duality and the separating hyperplane theorem](lectures/2025fall/Lecture04_slides.pdf) | [Duality](notes/2025fall/Lectures04-06_notes.pdf) | [LP duality]({{ '/quiz/quiz2-practice.html' | relative_url }}) | |
+| Th October 1 | [Linear programming duality and the separating hyperplane theorem](lectures/2026fall/Lecture04_slides.pdf) | [Duality](notes/2026fall/Lectures04-06_notes.pdf) | [LP duality]({{ '/quiz/quiz2-practice.html' | relative_url }}) | |
 | F October 2 | | |  | [Homework 1: LP Modeling and Geometry](https://github.com/stanford-cme-307/web/raw/main/homework/f26/hw1.zip) |
-| T October 6 | [Theorems of alternative and strong duality](lectures/2025fall/Lecture05_slides.pdf) | |  | |
-| Th October 8 | [Sensitivity analysis and applications](lectures/2025fall/Lecture06_slides.pdf) | |  | |
+| T October 6 | [Theorems of alternative and strong duality](lectures/2026fall/Lecture05_slides.pdf) | |  | |
+| Th October 8 | [Sensitivity analysis and applications](lectures/2026fall/Lecture06_slides.pdf) | |  | |
 | T October 13 | [Convex analysis and optimality conditions](lectures/2025fall/opt.pdf) | [Optimality conditions](notes/2025fall/lec7.pdf) | [Optimality conditions]({{ '/quiz/quiz3-practice.html' | relative_url }}) | |
-| Th October 15 | [Convex duality and KKT conditions](lectures/2025fall/Lecture08_slides.pdf) | [Convex duality and KKT conditions](notes/2025fall/Lectures08-09_notes.pdf) | [Lagrangians and Slater’s condition]({{ '/quiz/quiz4-practice.html' | relative_url }}) | |
+| Th October 15 | [Convex duality and KKT conditions](lectures/2026fall/Lecture08_slides.pdf) | [Convex duality and KKT conditions](notes/2026fall/Lectures08-09_notes.pdf) | [Lagrangians and Slater’s condition]({{ '/quiz/quiz4-practice.html' | relative_url }}) | |
 | F October 16 | | |  | [Homework 2: LP Duality and Sensitivity](https://github.com/stanford-cme-307/web/raw/main/homework/f26/hw2.zip) |
-| T October 20 | [KKT conditions and Fenchel duality](lectures/2025fall/Lecture09_slides.pdf) | | [Subgradients and Fenchel conjugacy]({{ '/quiz/quiz8-practice.html' | relative_url }}) | |
+| T October 20 | [KKT conditions and Fenchel duality](lectures/2026fall/Lecture09_slides.pdf) | | [Subgradients and Fenchel conjugacy]({{ '/quiz/quiz8-practice.html' | relative_url }}) | |
 | Th October 22 | [Conic optimization](lectures/2026fall/conic.pdf) | [Conic optimization](notes/2026fall/lec10.pdf) |  | |
 | T October 27 | [Gradient descent and Newton's method](lectures/2025fall/gd.pdf) | [Gradient descent](notes/2025fall/lec11.pdf) | [Gradient descent]({{ '/quiz/quiz5-practice.html' | relative_url }}) | |
 | W October 28 | | |  | [Homework 3: Convex Analysis and Duality](https://github.com/stanford-cme-307/web/raw/main/homework/f26/hw3.zip) |
@@ -41,8 +41,8 @@ Slides will sometimes be posted.  -->
 | T November 17 | TBA | TBA | TBA | |
 | Th November 19 | [Robust optimization](lectures/2026fall/Robust_Optimization_slides.pdf) | |  | |
 | November 23–27 | **Thanksgiving recess — no class** | |  | |
-| T December 1 | [Mixed-integer linear optimization](lectures/2025fall/Lecture16_slides.pdf) | [Discrete optimization](notes/2025fall/Lectures16-17_notes.pdf) | | |
-| Th December 3 | [Combinatorial optimization](lectures/2025fall/Lecture17_slides.pdf) | | [Robust optimization - practice quiz](quiz/robust_optimization_quiz_practice.pdf) | |
+| T December 1 | [Mixed-integer linear optimization](lectures/2026fall/Discrete_optimization_slides_1.pdf) | [Discrete optimization](notes/2026fall/Lectures18-19_Discrete_optimization_notes.pdf) | | |
+| Th December 3 | | | [Robust optimization - practice quiz](quiz/robust_optimization_quiz_practice.pdf) | |
 | F December 4 | | |  | **Project due** |
 | Sa December 5 | | |  | [Homework 5: Stochastic and Robust Optimization](https://github.com/stanford-cme-307/web/raw/main/homework/f26/hw5.zip) |
 | F December 11 | **Final exam, 12:15–1:45 pm** | |  | |
