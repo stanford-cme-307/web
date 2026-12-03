@@ -25,6 +25,8 @@ You may find previous qualifying and final exams useful for your studying, thoug
 - [2024 qualifying exam](homework/qual/2024-CME307-qual.pdf)
 - [2025 midterm exam](homework/qual/2025-CME307-midterm.pdf)
 
+No final exam in 2025.
+
 # OIT qualifying exam
 
 Information coming later...
