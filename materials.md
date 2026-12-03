@@ -42,7 +42,7 @@ Slides will sometimes be posted.  -->
 | Th November 19 | [Robust optimization](lectures/2026fall/Robust_Optimization_slides.pdf) | |  | |
 | November 23–27 | **Thanksgiving recess — no class** | |  | |
 | T December 1 | [Discrete optimization - slides #1](lectures/2026fall/Discrete_optimization_slides_1.pdf) | [Discrete optimization - notes](notes/2026fall/Lectures18-19_Discrete_optimization_notes.pdf) | | |
-| Th December 3 | | | [Robust optimization - practice quiz](quiz/robust_optimization_quiz_practice.pdf) | |
+| Th December 3 | [Discrete optimization - slides #2](lectures/2026fall/Discrete_optimization_slides_2.pdf) | | [Robust optimization - practice quiz](quiz/robust_optimization_quiz_practice.pdf) | |
 | F December 4 | | |  | **Project due** |
 | Sa December 5 | | |  | [Homework 5: Stochastic and Robust Optimization](https://github.com/stanford-cme-307/web/raw/main/homework/f26/hw5.zip) |
 | F December 11 | **Final exam, 12:15–1:45 pm** | |  | |
