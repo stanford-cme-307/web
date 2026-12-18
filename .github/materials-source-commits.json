@@ -1,0 +1,122 @@
+{
+  "lectures/2025fall/gd.pdf": {
+    "commit": "bc65f618e01464dc2824daa33d583590006c81ac",
+    "mode": "handout",
+    "sha256": "13ce65df770b46c9a97853813f9c11ae5e2ee67a4f40776b7350424ccdf7ab3e",
+    "target": "lectures/gd-published.pdf"
+  },
+  "lectures/2025fall/intro.pdf": {
+    "commit": "bc65f618e01464dc2824daa33d583590006c81ac",
+    "mode": "handout",
+    "sha256": "7639f8af91e78f39e241628f231c94121c9a10aacff6b1547dbeb99a2366b33b",
+    "target": "lectures/intro.pdf"
+  },
+  "lectures/2025fall/ipm.pdf": {
+    "commit": "bc65f618e01464dc2824daa33d583590006c81ac",
+    "mode": "handout",
+    "sha256": "22d0daf7ceda2798d4bd4f16c8cbf16810e538659e39f154b15370a91c0525bb",
+    "target": "lectures/ipm.pdf"
+  },
+  "lectures/2025fall/lp.pdf": {
+    "commit": "bc65f618e01464dc2824daa33d583590006c81ac",
+    "mode": "handout",
+    "sha256": "de569e359c467268cff6f8b444680b50860907648339df595d799671953bd4f0",
+    "target": "lectures/lp.pdf"
+  },
+  "lectures/2025fall/opt.pdf": {
+    "commit": "bc65f618e01464dc2824daa33d583590006c81ac",
+    "mode": "handout",
+    "sha256": "dd6bb0244b86e7472673b838f13e1e6dd017f84360ac3f116b8e893274725c87",
+    "target": "lectures/opt.pdf"
+  },
+  "lectures/2025fall/qn.pdf": {
+    "commit": "bc65f618e01464dc2824daa33d583590006c81ac",
+    "mode": "handout",
+    "sha256": "3e993d711fdd10ad0fd0e50822faecede2801548c7a6c0104f456ff5fb4005e8",
+    "target": "lectures/qn.pdf"
+  },
+  "lectures/2026fall/Discrete_optimization_slides_1.pdf": {
+    "commit": "3355546855da1f480a594e4f733441ed90980de3",
+    "mode": "handout",
+    "sha256": "bd15f790eca02f1c15231e0e7e3f878845319ab9e5c8a9ffd20ba8f3272f6b32",
+    "target": "lectures/guest-2026-Discrete_optimization_slides_1.pdf"
+  },
+  "lectures/2026fall/Discrete_optimization_slides_2.pdf": {
+    "commit": "3355546855da1f480a594e4f733441ed90980de3",
+    "mode": "handout",
+    "sha256": "743c3ba7b203cfd0f76643614503c1d7a4c27b6ba9cb23263ecd0343220dea0b",
+    "target": "lectures/guest-2026-Discrete_optimization_slides_2.pdf"
+  },
+  "lectures/2026fall/Lecture04_slides.pdf": {
+    "commit": "3355546855da1f480a594e4f733441ed90980de3",
+    "mode": "handout",
+    "sha256": "0d6d9dffff599b15ffdff2cfdcbc47dcc7c695af7cfcc62d8d3c1d74a73dfe43",
+    "target": "lectures/guest-2026-Lecture04_slides.pdf"
+  },
+  "lectures/2026fall/Lecture05_slides.pdf": {
+    "commit": "3355546855da1f480a594e4f733441ed90980de3",
+    "mode": "handout",
+    "sha256": "c61a676f8b3cb6b35e0529f25e6bb9662e30f3753a1e648c9ce79236e5479b49",
+    "target": "lectures/guest-2026-Lecture05_slides.pdf"
+  },
+  "lectures/2026fall/Lecture06_slides.pdf": {
+    "commit": "3355546855da1f480a594e4f733441ed90980de3",
+    "mode": "handout",
+    "sha256": "a99fb78837015d61cb94b38e04c7990c7359705cd4dc79aafc1ca82e330e68d2",
+    "target": "lectures/guest-2026-Lecture06_slides.pdf"
+  },
+  "lectures/2026fall/Lecture08_slides.pdf": {
+    "commit": "3355546855da1f480a594e4f733441ed90980de3",
+    "mode": "handout",
+    "sha256": "1927611aa804c79593d6497dd5497af5433a96aa1023ac6de471b73b96786d51",
+    "target": "lectures/guest-2026-Lecture08_slides.pdf"
+  },
+  "lectures/2026fall/Lecture09_slides.pdf": {
+    "commit": "3355546855da1f480a594e4f733441ed90980de3",
+    "mode": "handout",
+    "sha256": "0c3f0d6e96b6589799986410dd674e928affddd056e2bcfcc9fa3b7fe977512b",
+    "target": "lectures/guest-2026-Lecture09_slides.pdf"
+  },
+  "lectures/2026fall/Robust_Optimization_slides.pdf": {
+    "commit": "3355546855da1f480a594e4f733441ed90980de3",
+    "mode": "handout",
+    "sha256": "2b13b97ce81b7c388beb3d9587f1625c9c63c79bb47254eb8459542ce7c6fb36",
+    "target": "lectures/guest-2026-Robust_Optimization_slides.pdf"
+  },
+  "lectures/2026fall/conic.pdf": {
+    "commit": "bc65f618e01464dc2824daa33d583590006c81ac",
+    "mode": "handout",
+    "sha256": "4674007c2c5e408ef979ce850075dc8be03958b4f625000b2f9443b5ccc1ce7e",
+    "target": "lectures/conic.pdf"
+  },
+  "lectures/2026fall/ipm-condensed.pdf": {
+    "commit": "3355546855da1f480a594e4f733441ed90980de3",
+    "mode": "handout",
+    "sha256": "f3952b7449366af7d0908a7fd266b958ad1d2d79f42d7368e052f4f7096e2304",
+    "target": "lectures/guest-2026-ipm-condensed.pdf"
+  },
+  "lectures/2026fall/ipm.pdf": {
+    "commit": "3355546855da1f480a594e4f733441ed90980de3",
+    "mode": "handout",
+    "sha256": "f3952b7449366af7d0908a7fd266b958ad1d2d79f42d7368e052f4f7096e2304",
+    "target": "lectures/guest-2026-ipm-condensed.pdf"
+  },
+  "lectures/2026fall/qn-condensed.pdf": {
+    "commit": "3355546855da1f480a594e4f733441ed90980de3",
+    "mode": "handout",
+    "sha256": "3fea62810a934a91846c9c4d4fdc95d8548bf9701019adcbf05538667e4ffb0d",
+    "target": "lectures/guest-2026-qn-condensed.pdf"
+  },
+  "lectures/2026fall/qn.pdf": {
+    "commit": "3355546855da1f480a594e4f733441ed90980de3",
+    "mode": "handout",
+    "sha256": "3fea62810a934a91846c9c4d4fdc95d8548bf9701019adcbf05538667e4ffb0d",
+    "target": "lectures/guest-2026-qn-condensed.pdf"
+  },
+  "lectures/2026fall/stochastic-2027.pdf": {
+    "commit": "bc65f618e01464dc2824daa33d583590006c81ac",
+    "mode": "handout",
+    "sha256": "ba1767fc34b03ca4f81e856f5e3f9ee1993ebca713d7b836cd928974e4366779",
+    "target": "lectures/stochastic-2027-published.pdf"
+  }
+}

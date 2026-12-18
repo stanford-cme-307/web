@@ -28,7 +28,22 @@ bundle exec jekyll serve
 
 ## deploy the website
 
-on the github repo, go to settings -> pages and enable the website
+GitHub Pages uses the Publish course website workflow. Pull requests run
+the handout check. A push to `main` also builds and deploys the site
+after the check succeeds. Keep the Pages source set to GitHub Actions.
+
+Build slide PDFs from the sibling `materials` checkout. For example,
+
+```sh
+make -C ../materials/lectures update TERM=2026fall PDFS='lp.pdf'
+python3 .github/check_handouts.py
+```
+
+Commit the PDFs with `.github/materials-source-commits.json`. The check
+requires an embedded Beamer handout marker and matching checksum for every
+slide PDF added or changed since the last unverified release, plus all slide
+links on the current materials page. Untouched historical files stay archived.
+Stage new PDFs before running the local check.
 
 # Website template
 
